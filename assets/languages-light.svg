@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="413" height="230" viewBox="0 0 413 230" role="img">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.fade{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="412" height="229" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="23" width="4" height="14" rx="2" fill="url(#acc)"/><text x="36" y="34" font-size="14" font-weight="600" fill="#1f2328">Languages</text>
+<text x="24" y="210" font-size="10.5" fill="#57606a">across 50 repositories I committed to · by code size</text>
+<clipPath id="bar"><rect x="24" y="54" width="365" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="24" y="54" width="326.0017878711076" height="10" fill="#3178c6"/><rect x="350.0017878711076" y="54" width="28.67400273588708" height="10" fill="#f1e05a"/><rect x="378.67579060699467" y="54" width="8.615935161120477" height="10" fill="#3572A5"/><rect x="387.29172576811516" y="54" width="2" height="10" fill="#00B4AB"/><rect x="389.29172576811516" y="54" width="2" height="10" fill="#b07219"/></g>
+<g class="fade" style="animation-delay:0s"><circle cx="29" cy="94" r="5" fill="#3178c6"/>
+<text x="42" y="98" font-size="12.5" fill="#1f2328">TypeScript</text>
+<text x="190.5" y="98" text-anchor="end" class="mono" font-size="12" fill="#57606a">89.3%</text></g><g class="fade" style="animation-delay:0.08s"><circle cx="211.5" cy="94" r="5" fill="#f1e05a"/>
+<text x="224.5" y="98" font-size="12.5" fill="#1f2328">JavaScript</text>
+<text x="373" y="98" text-anchor="end" class="mono" font-size="12" fill="#57606a">7.9%</text></g><g class="fade" style="animation-delay:0.16s"><circle cx="29" cy="124" r="5" fill="#3572A5"/>
+<text x="42" y="128" font-size="12.5" fill="#1f2328">Python</text>
+<text x="190.5" y="128" text-anchor="end" class="mono" font-size="12" fill="#57606a">2.4%</text></g><g class="fade" style="animation-delay:0.24s"><circle cx="211.5" cy="124" r="5" fill="#00B4AB"/>
+<text x="224.5" y="128" font-size="12.5" fill="#1f2328">Dart</text>
+<text x="373" y="128" text-anchor="end" class="mono" font-size="12" fill="#57606a">0.4%</text></g><g class="fade" style="animation-delay:0.32s"><circle cx="29" cy="154" r="5" fill="#b07219"/>
+<text x="42" y="158" font-size="12.5" fill="#1f2328">Java</text>
+<text x="190.5" y="158" text-anchor="end" class="mono" font-size="12" fill="#57606a">0.1%</text></g>
+</svg>
