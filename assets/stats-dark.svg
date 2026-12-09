@@ -11,17 +11,17 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 </defs>
 <rect x="0.5" y="0.5" width="839" height="149" rx="14" fill="#0f141b" stroke="#262c36"/>
 <rect x="24" y="23" width="4" height="14" rx="2" fill="url(#acc)"/><text x="36" y="34" font-size="14" font-weight="600" fill="#e6edf3">Activity</text>
-<text x="816" y="34" text-anchor="end" font-size="11.5" fill="#8b949e">incl. private &amp; proprietary repositories · updated 2026-12-08</text>
+<text x="816" y="34" text-anchor="end" font-size="11.5" fill="#8b949e">incl. private &amp; proprietary repositories · updated 2026-12-09</text>
 <g class="fade" style="animation-delay:0s" transform="translate(24 52)">
 <rect width="187.5" height="76" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="14" y="22" font-size="11" fill="#8b949e" letter-spacing=".5">COMMITS</text>
-<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="url(#acc)">4,284</text>
+<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="url(#acc)">4,285</text>
 <text x="14" y="68" font-size="10.5" fill="#8b949e">last 12 months</text>
 </g>
 <g class="fade" style="animation-delay:0.12s" transform="translate(225.5 52)">
 <rect width="187.5" height="76" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="14" y="22" font-size="11" fill="#8b949e" letter-spacing=".5">ACTIVE DAYS</text>
-<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="#e6edf3">243</text>
+<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="#e6edf3">244</text>
 <text x="14" y="68" font-size="10.5" fill="#8b949e">of 365 · 67%</text>
 </g>
 <g class="fade" style="animation-delay:0.24s" transform="translate(427 52)">
@@ -33,7 +33,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 <g class="fade" style="animation-delay:0.36s" transform="translate(628.5 52)">
 <rect width="187.5" height="76" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="14" y="22" font-size="11" fill="#8b949e" letter-spacing=".5">LAST 30 DAYS</text>
-<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="#e6edf3">1,493</text>
+<text x="14" y="52" class="mono" font-size="24" font-weight="700" fill="#e6edf3">1,444</text>
 <text x="14" y="68" font-size="10.5" fill="#8b949e">18 repositories active this year</text>
 </g>
 </svg>

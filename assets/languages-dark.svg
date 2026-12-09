@@ -13,7 +13,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 <rect x="24" y="23" width="4" height="14" rx="2" fill="url(#acc)"/><text x="36" y="34" font-size="14" font-weight="600" fill="#e6edf3">Languages</text>
 <text x="24" y="210" font-size="10.5" fill="#8b949e">across 51 repositories I committed to · by code size</text>
 <clipPath id="bar"><rect x="24" y="54" width="365" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="24" y="54" width="325.26539676681926" height="10" fill="#3178c6"/><rect x="349.26539676681926" y="54" width="30.05660625710063" height="10" fill="#f1e05a"/><rect x="379.3220030239199" y="54" width="8.076645589655852" height="10" fill="#3572A5"/><rect x="387.39864861357574" y="54" width="2" height="10" fill="#00B4AB"/><rect x="389.39864861357574" y="54" width="2" height="10" fill="#b07219"/></g>
+<g clip-path="url(#bar)"><rect x="24" y="54" width="325.23589603536954" height="10" fill="#3178c6"/><rect x="349.23589603536954" y="54" width="30.0872116245231" height="10" fill="#f1e05a"/><rect x="379.3231076598926" y="54" width="8.075723730176085" height="10" fill="#3572A5"/><rect x="387.3988313900687" y="54" width="2" height="10" fill="#00B4AB"/><rect x="389.3988313900687" y="54" width="2" height="10" fill="#b07219"/></g>
 <g class="fade" style="animation-delay:0s"><circle cx="29" cy="94" r="5" fill="#3178c6"/>
 <text x="42" y="98" font-size="12.5" fill="#e6edf3">TypeScript</text>
 <text x="190.5" y="98" text-anchor="end" class="mono" font-size="12" fill="#8b949e">89.1%</text></g><g class="fade" style="animation-delay:0.08s"><circle cx="211.5" cy="94" r="5" fill="#f1e05a"/>
